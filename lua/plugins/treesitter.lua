@@ -1,5 +1,3 @@
--- TREESITTER CONFIG
-
 return {
   {
     "nvim-treesitter/nvim-treesitter",
@@ -10,6 +8,7 @@ return {
         "c",
         "cpp",
         "python",
+        "go",
         "java",
         "lua",
         "vim",
@@ -54,7 +53,7 @@ return {
       -- constructor_declaration (java), while skipping calls.
       local function is_function_node(t)
         return (t:find("function") or t:find("method") or t:find("constructor"))
-          and (t:find("_definition$") or t:find("_declaration$"))
+            and (t:find("_definition$") or t:find("_declaration$"))
       end
 
       _G.TSFoldFunction = function()
