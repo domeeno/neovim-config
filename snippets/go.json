@@ -1,0 +1,29 @@
+{
+  "if err != nil": {
+    "prefix": "iferr",
+    "body": [
+      "if err != nil {",
+      "\t${1:panic(err)}",
+      "}"
+    ],
+    "description": "if err != nil"
+  },
+  "env lookup": {
+    "prefix": "env",
+    "body": [
+      "if ${1:value}, exists := os.LookupEnv(\"${2:ENV}\"); exists {",
+      "\t${3:handleExists}",
+      "} else {",
+      "\t${4:handleMissing}",
+      "}"
+    ]
+  },
+  "throw error": {
+    "prefix": "thrownew",
+    "body": [
+      "if ${1:condition} {",
+      "\treturn errors.New(\"${2:message}\")",
+      "}"
+    ]
+  }
+}

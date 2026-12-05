@@ -1,0 +1,14 @@
+{
+  "ifndef": {
+    "prefix": "ifndef",
+    "body": [
+      "#ifndef ${1:HEADER_H}",
+      "#define ${1:HEADER_H}",
+      "",
+      "${2:defs}",
+      "",
+      "#endif // ${1:HEADER_H}"
+    ],
+    "description": "Header ifnfdef"
+  }
+}

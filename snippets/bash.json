@@ -1,0 +1,11 @@
+{
+  "init": {
+    "prefix": "init",
+    "body": [
+      "#!/usr/bin/env bash\n",
+      "set -Eeuo pipefail\n",
+      "${1:codingilifying}"
+    ],
+    "description": "simple bash script starting template"
+  }
+}

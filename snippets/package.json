@@ -11,6 +11,16 @@
       },
       {
         "language": [
+          "bash",
+          "csh",
+          "ksh",
+          "sh",
+          "zsh"
+        ],
+        "path": "./bash.json"
+      },
+      {
+        "language": [
           "python"
         ],
         "path": "./py.json"
@@ -20,6 +30,19 @@
           "c"
         ],
         "path": "./c.json"
+      },
+      {
+        "language": [
+          "go"
+        ],
+        "path": "./go.json"
+      },
+      {
+        "language": [
+          "c",
+          "cpp"
+        ],
+        "path": "./cpp.json"
       }
     ]
   }
